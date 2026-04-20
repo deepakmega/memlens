@@ -29,8 +29,13 @@ dev = [
     "pytest",
     "pytest-asyncio",
     "sentence-transformers",
-    "torch"
+    "torch",
+    "httpx"
 ]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
 
 [project.scripts]
 memlens = "memlens.cli:app"
