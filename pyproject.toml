@@ -10,5 +10,27 @@ dependencies = [
     "fastapi",
     "uvicorn[standard]",
     "faiss-cpu",
-    "annoy"
+    "annoy",
+    "gitpython",
+    "numpy",
+    "typer",
+    "click",
+    "rich",
+    "openai",
+    "anthropic"
 ]
+
+[project.optional-dependencies]
+embeddings = [
+    "sentence-transformers",
+    "torch"
+]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+    "sentence-transformers",
+    "torch"
+]
+
+[project.scripts]
+memlens = "memlens.cli:app"

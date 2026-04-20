@@ -1,3 +1,5 @@
+from .cli import app
+
 if __name__ == "__main__":
     banner = """\
 ╔═══════════════════════════════════════╗
@@ -5,3 +7,5 @@ if __name__ == "__main__":
 ║   Git-native memory manager          ║
 ╚═══════════════════════════════════════╝"""
     print(banner)
+    app()
+
