@@ -1,6 +1,5 @@
 """Tests for FastAPI endpoints."""
 import sys
-import importlib
 import pytest
 from fastapi.testclient import TestClient
 

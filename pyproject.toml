@@ -28,8 +28,6 @@ embeddings = [
 dev = [
     "pytest",
     "pytest-asyncio",
-    "sentence-transformers",
-    "torch",
     "httpx"
 ]
 
